@@ -24,8 +24,6 @@
     "ncr.MixinPlayerList",
     "ncr.MixinPlayerListLegacy",
     "ncr.MixinServerGamePacketListenerImpl",
-    "ncr.MixinServerboundChatCommandPacket",
-    "ncr.MixinServerboundChatPacket",
     "ncr.MixinServerboundChatSessionUpdatePacket",
     "PlayerListMixin"
   ],
